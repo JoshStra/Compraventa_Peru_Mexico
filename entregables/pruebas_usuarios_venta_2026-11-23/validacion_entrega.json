@@ -1,0 +1,511 @@
+{
+  "validatedUtc": "2026-11-24T01:40:10.987292+00:00",
+  "runId": "qa-mwu0dedm",
+  "documentSha256": "44eed09edefa3f60fcc99ec031eb9240a5bf6a15ad3d8358f9843abdd18aedb2",
+  "uiCasesPassed": 12,
+  "databaseChecksPassed": 8,
+  "pages": [
+    {
+      "page": 1,
+      "images": 0,
+      "textCharacters": 1837
+    },
+    {
+      "page": 2,
+      "images": 1,
+      "textCharacters": 621
+    },
+    {
+      "page": 3,
+      "images": 1,
+      "textCharacters": 631
+    },
+    {
+      "page": 4,
+      "images": 1,
+      "textCharacters": 637
+    },
+    {
+      "page": 5,
+      "images": 1,
+      "textCharacters": 627
+    },
+    {
+      "page": 6,
+      "images": 1,
+      "textCharacters": 667
+    },
+    {
+      "page": 7,
+      "images": 1,
+      "textCharacters": 622
+    },
+    {
+      "page": 8,
+      "images": 1,
+      "textCharacters": 623
+    },
+    {
+      "page": 9,
+      "images": 1,
+      "textCharacters": 582
+    },
+    {
+      "page": 10,
+      "images": 1,
+      "textCharacters": 605
+    },
+    {
+      "page": 11,
+      "images": 1,
+      "textCharacters": 638
+    },
+    {
+      "page": 12,
+      "images": 1,
+      "textCharacters": 649
+    },
+    {
+      "page": 13,
+      "images": 1,
+      "textCharacters": 700
+    },
+    {
+      "page": 14,
+      "images": 1,
+      "textCharacters": 1264
+    }
+  ],
+  "visualReview": {
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "method": "Revisión visual de las 14 páginas de qa-2. Tras aclarar la redacción de UV-05, qa-3 conserva 13 páginas idénticas píxel a píxel y su página 6 se revisó de nuevo.",
+    "defectsObserved": 0
+  },
+  "nativeBrowserCaptures": 13,
+  "privatePasswordsExcluded": true,
+  "checks": [
+    {
+      "check": "12 casos únicos de interfaz aprobados",
+      "status": "APROBADA"
+    },
+    {
+      "check": "8 comprobaciones de PostgreSQL aprobadas",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Documento coincide con su manifest",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Referencia histórica conservada",
+      "status": "APROBADA"
+    },
+    {
+      "check": "12 encabezados de casos únicos",
+      "status": "APROBADA"
+    },
+    {
+      "check": "13 imágenes insertadas en línea y sin anclas flotantes",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Identificadores de dibujos únicos",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Sin formularios históricos en el nuevo reporte",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Se conserva word/styles.xml",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Se conserva word/numbering.xml",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Se conserva word/theme/theme1.xml",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Se conserva la sección y sus márgenes",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/01-vendedor-creado.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/02-articulo-publicado.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/03-comprador-creado.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/04-mensaje-comprador.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/05-respuesta-vendedor.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/06-respuesta-recibida-comprador.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/07-solicitud-pendiente.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/08-solicitud-aceptada.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/09-venta-finalizada-vendedor.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/10-venta-finalizada-comprador.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/11-calificacion-registrada.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/13-vendido-y-comentario.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen original capturas/12-perfil-persistente.jpg",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Solo las 13 imágenes de este recorrido están en el paquete",
+      "status": "APROBADA"
+    },
+    {
+      "check": "14 páginas renderizadas",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 1 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 1",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 1",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 1",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 2 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 2",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 2",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 2",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 2",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 3 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 3",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 3",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 3",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 3",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 4 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 4",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 4",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 4",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 4",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 5 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 5",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 5",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 5",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 5",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 6 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 6",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 6",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 6",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 6",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 7 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 7",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 7",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 7",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 7",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 8 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 8",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 8",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 8",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 8",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 9 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 9",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 9",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 9",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 9",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 10 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 10",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 10",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 10",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 10",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 11 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 11",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 11",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 11",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 11",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 12 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 12",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 12",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 12",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 12",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 13 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 13",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 13",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 13",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Ficha completa en página 13",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Página 14 legible y no vacía",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imágenes por página 14",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Texto dentro de página 14",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Imagen dentro de página 14",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Las ocho comprobaciones figuran en el apéndice",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Tras la corrección editorial solo cambió la página 6",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Se reconocen las dos contraseñas privadas para excluirlas",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Las contraseñas privadas no están en los artefactos públicos",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Cuatro fuentes coinciden con el contenedor",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Sesiones QA cerradas",
+      "status": "APROBADA"
+    },
+    {
+      "check": "Todas las observaciones pertenecen al 23 de noviembre de México",
+      "status": "APROBADA"
+    }
+  ]
+}

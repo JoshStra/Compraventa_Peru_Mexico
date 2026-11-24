@@ -65,6 +65,8 @@ Las pruebas de API y navegador requieren PostgreSQL local. Cada ejecución full 
 
 La [validación del registro sin confirmación](docs/registro-sin-confirmacion/2026-11-12/README.md) documenta las pruebas del comportamiento actual. La [validación inicial del correo local](docs/correo-demo/2026-11-12/README.md) se conserva como evidencia histórica del flujo anterior.
 
+Las [pruebas entre usuarios del 23 de noviembre](entregables/pruebas_usuarios_venta_2026-11-23/README.md) aprobaron 12 casos de interfaz y ocho comprobaciones de PostgreSQL: creación de dos cuentas, mensajes en ambos sentidos, solicitud, aceptación y finalización de una venta ficticia, calificación y persistencia. Incluyen un Word de 14 páginas con 13 capturas originales. Los registros sintéticos se conservaron y las sesiones quedaron cerradas; no hubo pago ni entrega reales.
+
 El prototipo anterior sigue en AppShell como demostración explícita con `VITE_DEMO_MODE=true`. No se usa como sustituto de una API ausente y no es el modo predeterminado. Sus pruebas de regresión se conservan.
 
 ## Documentación

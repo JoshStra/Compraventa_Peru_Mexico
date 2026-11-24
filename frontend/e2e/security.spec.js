@@ -122,3 +122,54 @@ test("SEC-UI-02 historial de rentas ofrece devolución solo para la renta vigent
     fullPage: true,
   });
 });
+
+test("SEC-UI-03 URL privada exige sesión y la API administrativa devuelve 401", async ({
+  page,
+}, info) => {
+  await page.goto("/?vista=gestion&role=admin&authenticated=true");
+  await expect(page.getByRole("dialog")).toBeVisible();
+  await expect(
+    page.getByRole("button", { name: "Entrar", exact: true }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("heading", { name: "Gestión del sistema", exact: true }),
+  ).toHaveCount(0);
+  const response = await page.request.get(
+    "/api/v1/admin/overview?role=admin&authenticated=true",
+  );
+  expect(response.status()).toBe(401);
+  expect((await response.json()).error.code).toBe("AUTH_REQUIRED");
+  await page.screenshot({
+    path: evidencePath(info, "url-sin-sesion"),
+    fullPage: true,
+  });
+});
+
+test("SEC-UI-04 URL de gestión no eleva al estudiante y la API devuelve 403", async ({
+  page,
+}, info) => {
+  const student = await person("url-student");
+  await page.goto("/");
+  await login(page, student.input);
+  await page.goto(
+    `/?vista=gestion&role=admin&userId=${student.user.id}&authenticated=true`,
+  );
+  await expect(
+    page.getByRole("button", { name: "Abrir mi perfil", exact: true }),
+  ).toBeVisible();
+  await expect(page).not.toHaveURL(/vista=gestion/);
+  await expect(
+    page.getByRole("heading", { name: "Gestión del sistema", exact: true }),
+  ).toHaveCount(0);
+  const response = await page.request.get(
+    `/api/v1/admin/overview?role=admin&userId=${student.user.id}`,
+  );
+  expect(response.status()).toBe(403);
+  expect((await response.json()).error.code).toBe("ADMIN_REQUIRED");
+  const session = await page.request.get("/api/v1/auth/session");
+  expect((await session.json()).user.role).toBe("student");
+  await page.screenshot({
+    path: evidencePath(info, "url-estudiante-sin-admin"),
+    fullPage: true,
+  });
+});

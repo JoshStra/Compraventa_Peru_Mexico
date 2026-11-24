@@ -1,0 +1,89 @@
+{
+  "checkedUtc": "2026-11-24T01:54:20.586Z",
+  "origin": "http://127.0.0.1:3000",
+  "readOnly": true,
+  "checks": [
+    {
+      "id": "RUN-01",
+      "route": "/api/v1/listings?q='%20OR%201%3D1%20--",
+      "status": 200,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.176Z"
+    },
+    {
+      "id": "RUN-02",
+      "route": "/api/v1/admin/overview?role=admin&authenticated=true",
+      "status": 401,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.182Z"
+    },
+    {
+      "id": "RUN-03",
+      "route": "/api/v1/conversations?role=admin",
+      "status": 401,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.184Z"
+    },
+    {
+      "id": "RUN-04",
+      "route": "/api/v1/images/%2e%2e%2f.env",
+      "status": 400,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.187Z"
+    },
+    {
+      "id": "RUN-05",
+      "route": "/.env",
+      "status": 200,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.190Z"
+    },
+    {
+      "id": "RUN-06",
+      "route": "/backend/.env",
+      "status": 200,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.193Z"
+    },
+    {
+      "id": "RUN-07",
+      "route": "/.git/config",
+      "status": 200,
+      "state": "passed",
+      "checkedUtc": "2026-11-24T01:54:20.194Z"
+    }
+  ],
+  "sourceFiles": {
+    "backend/src/app.js": "8031da6a8ae826bdd2d427537f3108211ef7d8863bade77153487ff5548999ef",
+    "backend/src/config.js": "c42d0afb0c60a436366d647260def14a8beda5776f616e26bf2241c1c575a610",
+    "backend/src/controllers/listings.js": "729c26f1b37d27711c90c2ce24d699795f23c8dc8b3f6892435501b82d23a609",
+    "backend/src/middleware/auth.js": "f300d4830640ec8a54ea80cf4ffee9dc1e07b3b27b88f1fb9f7fd46d27f51ed4",
+    "backend/src/middleware/errors.js": "4f445ca4367aa9468c5c67562598838854d99cd1452fcc614dfcd3f5562dfe9e",
+    "backend/src/models/migrate.js": "cd643115e6e34fe8af4e0e7b97bdeb21a16934ab6123e65dcce2c14fafbc77d0",
+    "backend/src/repositories/database.js": "9251307687a1dd8c0a07734605955214d7d0beb4f311bee091913b68cd7437cd",
+    "backend/src/repositories/listings.js": "9274a680a25504dd6b3b2af22f7482b8a427c2cde13f715337360863e251a043",
+    "backend/src/repositories/users.js": "3f99a0d8a393d60d879cf067fce808ce72bb272e45d093f426333c06275e52d8",
+    "backend/src/routes/auth.js": "e23c2d19465fadf520017f19c80498591bf9880fee1c2602dfff2c85a9457c5c",
+    "backend/src/routes/conversations.js": "950d53a07a50d8c52cc7eabbff7805780c2b6b410d7517982f042fe654130fbe",
+    "backend/src/routes/listings.js": "dd374d0b3cb62e12048e05c9f5bd5362e45a40a32a9689b1da409dff71def8b3",
+    "backend/src/routes/moderation.js": "b11af294a72fcb21d378486b0b1b910359dc7eb822d6ddfc2435e699d626525e",
+    "backend/src/routes/operations.js": "c04f4081581174ff9f437aba5ed2275933910befbf51b15239cae22c99578698",
+    "backend/src/scripts/admin.js": "2568e3d1c0f80d2ca63b2f9f339caee669bfab56035d487817db1eca2c13a478",
+    "backend/src/server.js": "fdd314686a03770115d5250efffd8dae05651b5829dfdad390c92a0cd0fbbde6",
+    "backend/src/services/auth.js": "5211a5a32d992fe4b726400a2019233870641532146a6750acba27d10137997d",
+    "backend/src/services/conversations.js": "5f1c299f6c2f054b93fb9c330c8891a73a90a25f19b0b90b43c9bedf5a31a27a",
+    "backend/src/services/listings.js": "ee3f17a43fdd9113d83c208fa5e6c757a96898dbfa486945ee5bcdc550e8cb7b",
+    "backend/src/services/mailer.js": "708699aafbee9eacf9965aa9916da43d4912dfd4c1204479f89d3e3e535c7ea0",
+    "backend/src/services/moderation.js": "91c5cea1edcb04d741dccd3453936bc249164987faa004adcc1fa8bb76462e84",
+    "backend/src/services/objectStorage.js": "c164147a981fed3eeb0f95028f9f2636c1137d710058182cc84c0c87206fb380",
+    "backend/src/services/operations.js": "346f82be4d8ec82a6de49a06220c2f27e81caf33319dcf71776183c8f74d9ae4",
+    "backend/src/validators/index.js": "acbbf1925e57aa1018666f41c0785c2241dabd200b16a8b611391f4cc0e579ae",
+    "backend/src/validators/listings.js": "72d0e2ce905c5f2d96512e06e42bc9cb765e96eeb1d3dce074ebd8899d0095a6",
+    "backend/src/validators/operations.js": "93694ebc5ae1668a44656056d99c6373a16ee20f7acb9b3b9af1507b28ecaed0",
+    "frontend/dist/assets/ConnectedApp-gsH8CEwz.js": "1778f96f0e7938444a177ee6076989d146cd249189b5fb457f1c2846257c94e7",
+    "frontend/dist/assets/index-B9ae-SeE.js": "ff5e342040ee8ac0adeb27e40ab94ea69d280b5ac41b4393f5bbbd93cd0dfa9b"
+  },
+  "allSourceFilesMatchContainer": true,
+  "remainingTestSchemas": 0,
+  "notes": "Las rutas no API de archivos secretos responden con el HTML público de la SPA y no con el contenido del archivo. La comprobación no crea ni modifica usuarios o recursos."
+}

@@ -22,6 +22,8 @@ MAIL_DELIVERY_MODE=local_demo exige SMTP local, URL del buzón HTTP en loopback 
 
 ## Base y API
 
+La [revalidación del 23 de noviembre de 2026](security-url-sql/2026-11-23/README.md) aprobó 60 pruebas de API, ocho ejecuciones de navegador y siete comprobaciones de solo lectura en Docker. Incluye nuevos intentos de SQL injection, cambios de IDs, acceso directo por URL, cookies inventadas, parámetros de rol y cabeceras manipuladas. No se obtuvo acceso indebido con esos intentos. Conserva resultados primarios, capturas y sus límites de alcance.
+
 Las consultas usan parámetros y las migraciones incluyen claves foráneas, rangos e índices de unicidad. Los errores internos se ocultan tras un identificador de solicitud y los logs del servidor omiten cuerpos, contraseñas y tokens. La configuración de producción exige HTTPS y almacenamiento de objetos externo.
 
 Las pruebas se ejecutan en esquemas PostgreSQL con prefijo test y nombres aleatorios; se rechazan conexiones de pruebas a hosts ajenos a localhost. Los fixtures no representan alumnos reales. Las pruebas iniciales del esquema únicamente verifican catálogo y rollback en la base local del proyecto.

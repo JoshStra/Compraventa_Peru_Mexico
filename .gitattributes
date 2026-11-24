@@ -1,6 +1,11 @@
 *.pdf binary
 *.docx binary
 *.woff2 binary
+docs/security-url-sql/**/*.md text eol=lf
+docs/security-url-sql/**/*.txt text eol=lf
+docs/security-url-sql/**/*.json text eol=lf
+docs/security-url-sql/**/*.xml text eol=lf
+docs/security-url-sql/**/*.sha256 text eol=lf
 entregables/pruebas_usuarios_venta_2026-11-23/**/*.md text eol=lf
 entregables/pruebas_usuarios_venta_2026-11-23/**/*.json text eol=lf
 entregables/pruebas_usuarios_venta_2026-11-23/**/*.sha256 text eol=lf

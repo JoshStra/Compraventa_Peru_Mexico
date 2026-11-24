@@ -1,0 +1,21 @@
+{
+  "startedUtc": "2026-11-24T01:53:12.571Z",
+  "finishedUtc": "2026-11-24T01:53:23.765Z",
+  "durationSeconds": 11.194,
+  "exitCode": 0,
+  "baseCommit": "bfc9848af210f60059e1b854a04f937d75057fbc",
+  "command": "npx playwright test --config=frontend/playwright.config.js security.spec.js --reporter=list,json",
+  "projects": [
+    "desktop",
+    "mobile"
+  ],
+  "scope": "Frontend compilado y API en loopback 4180 con PostgreSQL en esquema test_ aislado y eliminado al concluir.",
+  "stats": {
+    "startTime": "2026-11-24T01:53:13.268Z",
+    "duration": 10475.508,
+    "expected": 8,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

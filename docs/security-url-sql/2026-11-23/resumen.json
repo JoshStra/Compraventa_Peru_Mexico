@@ -1,0 +1,93 @@
+{
+  "validatedUtc": "2026-11-24T01:56:27.484Z",
+  "baseCommit": "bfc9848af210f60059e1b854a04f937d75057fbc",
+  "results": {
+    "api": {
+      "passed": 60,
+      "failed": 0,
+      "skipped": 0,
+      "source": "api.xml"
+    },
+    "browser": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "flaky": 0,
+      "source": "navegador.json"
+    },
+    "runtime": {
+      "readOnlyChecksPassed": 7,
+      "source": "runtime.json"
+    }
+  },
+  "newApiCases": [
+    "SQL-URL-01 búsquedas con SQL se tratan como valores y conservan datos",
+    "SQL-URL-02 IDs filtros y credenciales manipulados no ejecutan SQL",
+    "SQL-URL-03 acceso directo y cookie inventada no sustituyen la sesión",
+    "SQL-URL-04 URLs cabeceras y métodos alternos no elevan al estudiante a admin",
+    "SQL-URL-05 conocer IDs ajenos no permite leer mensajes ni modificar recursos",
+    "SQL-URL-06 parámetros de identidad no cambian el alcance de listas privadas"
+  ],
+  "newBrowserCases": [
+    "SEC-UI-03",
+    "SEC-UI-04"
+  ],
+  "browserProjects": [
+    "desktop",
+    "mobile"
+  ],
+  "newUrlCapturesVisuallyReviewed": [
+    "desktop-url-sin-sesion.png",
+    "desktop-url-estudiante-sin-admin.png",
+    "mobile-url-sin-sesion.png",
+    "mobile-url-estudiante-sin-admin.png"
+  ],
+  "screenshots": [
+    {
+      "file": "capturas/desktop-security-rental-history.png",
+      "sha256": "faf1bddeac14b3bf65e9ac22b86dcd093cbddd5a2534c63c0e5897dfabb7b902"
+    },
+    {
+      "file": "capturas/desktop-security-xss-catalog.png",
+      "sha256": "b6d4df1439b6144e9bc8fbdbfcf38b03d64f4c40f85d5319c0b566a54493c3e0"
+    },
+    {
+      "file": "capturas/desktop-security-xss-message.png",
+      "sha256": "4245364cb702aa99535903c7ace2d354e76bdd4bdecaa3be0df21054711a4b8b"
+    },
+    {
+      "file": "capturas/desktop-url-estudiante-sin-admin.png",
+      "sha256": "13cc578c4a1ac5b4b0ded863aa6755f4aa8c4b03a8d73088ee948a3464aa9096"
+    },
+    {
+      "file": "capturas/desktop-url-sin-sesion.png",
+      "sha256": "be6566ce4ae3706a2bce283f50ffac192f0eef8f20f33d35c7c2ff9af9b1fded"
+    },
+    {
+      "file": "capturas/mobile-security-rental-history.png",
+      "sha256": "436aea90c76a607daa93078696a6c38b6cabcde68d12e26b21663b7d5f97b5ca"
+    },
+    {
+      "file": "capturas/mobile-security-xss-catalog.png",
+      "sha256": "9aabce9740ec2e75e585be4589247a11dcb3117bed76e317924ce8eb28ca7b47"
+    },
+    {
+      "file": "capturas/mobile-security-xss-message.png",
+      "sha256": "308347b09d5c7643033ac779227356d009ee8ef85cf057e96c1c2dfabbbd33f5"
+    },
+    {
+      "file": "capturas/mobile-url-estudiante-sin-admin.png",
+      "sha256": "37a72b67223f6b3334e767d90ec3a7f4b621f3559949ab3c2c228385bb882e23"
+    },
+    {
+      "file": "capturas/mobile-url-sin-sesion.png",
+      "sha256": "c7a7e4787cba076c104220c082be780fdff8f5ff0029c75c309a4036cf41e4e0"
+    }
+  ],
+  "testSourceHashes": {
+    "backend/test/sql-url-security.test.js": "87da48304e4df626f0ce6d99093e87671e2b75f1bf063efbfef2035c38f7b37d",
+    "frontend/e2e/security.spec.js": "71e9382d282565673654b6dae53ba9efe8c916656b6b6102ff1fb19226ada490"
+  },
+  "applicationChangesRequired": false,
+  "limits": "Intentos descritos contra la instalación local; no constituye una garantía absoluta ni auditoría de servicios de producción."
+}

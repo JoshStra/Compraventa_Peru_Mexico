@@ -1,0 +1,24 @@
+{
+  "startedUtc": "2026-12-10T20:29:34.554Z",
+  "finishedUtc": "2026-12-10T20:30:04.322Z",
+  "durationSeconds": 29.768,
+  "exitCode": 0,
+  "node": "v24.12.0",
+  "baseCommit": "9215e4ec4923c1e93fae4430c5036ea88a2c94af",
+  "testFiles": [
+    "test/auth.test.js",
+    "test/config.test.js",
+    "test/conversations.test.js",
+    "test/database.test.js",
+    "test/initial-admin.test.js",
+    "test/listings.test.js",
+    "test/moderation.test.js",
+    "test/operations.test.js",
+    "test/persistence.test.js",
+    "test/security.test.js",
+    "test/sql-url-security.test.js"
+  ],
+  "command": "node --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.js",
+  "scope": "API real con PostgreSQL local y esquemas aleatorios test_ que se eliminan al concluir; datos persistentes del usuario fuera de esos esquemas.",
+  "timezone": "America/Mexico_City"
+}

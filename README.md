@@ -71,6 +71,8 @@ El prototipo anterior sigue en AppShell como demostración explícita con `VITE_
 
 ## Documentación
 
+La [instalación con administrador inicial](docs/ADMIN_INICIAL.md) permite entregar un paquete Docker con PostgreSQL y una cuenta administrativa creada al primer arranque. Sus credenciales y el respaldo de la base se entregan en el ZIP privado, fuera del repositorio.
+
 - [Auditoría inicial](docs/AUDITORIA_INICIAL.md)
 - [Contrato de API](docs/API.md)
 - [Base de datos y migraciones](docs/DATABASE.md)

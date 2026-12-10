@@ -1,6 +1,10 @@
 *.pdf binary
 *.docx binary
 *.woff2 binary
+docs/admin-inicial/**/*.md text eol=lf
+docs/admin-inicial/**/*.json text eol=lf
+docs/admin-inicial/**/*.txt text eol=lf
+docs/admin-inicial/**/*.xml text eol=lf
 docs/security-url-sql/**/*.md text eol=lf
 docs/security-url-sql/**/*.txt text eol=lf
 docs/security-url-sql/**/*.json text eol=lf

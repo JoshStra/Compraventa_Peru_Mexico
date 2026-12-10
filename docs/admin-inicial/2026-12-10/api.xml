@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="el registro funciona sin correo y no genera tokens ni mensajes de verificación" time="0.552181" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="registro institucional almacena hash y nunca inventa la verificación" time="0.083729" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="rechaza dominios ajenos, contraseñas cortas, roles y duplicados" time="0.101349" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="las rutas retiradas de verificación ya no aceptan enlaces" time="0.088250" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="sesión HttpOnly, CSRF, persistencia y cierre revocable" time="0.092375" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="recuperación cambia la contraseña y revoca las sesiones previas" time="0.301449" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="rechaza orígenes extraños y tokens vencidos" time="0.153319" classname="test" file="<REPO>\backend\test\auth.test.js"/>
+	<testcase name="Render proporciona el origen HTTPS inicial sin adivinar el dominio asignado" time="0.001866" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="PUBLIC_URL y CORS_ORIGINS explícitos prevalecen sobre el dominio de Render" time="0.000932" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="la detección de Render no permite HTTP ni orígenes con rutas" time="0.000765" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="producción sigue rechazando URL ausente y almacenamiento local" time="0.000266" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="el buzón de demostración solo permite SMTP y una interfaz locales" time="0.000476" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="la demostración rechaza proveedores externos y remitente ausente" time="0.000431" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="la configuración productiva no acepta el correo de demostración" time="0.000198" classname="test" file="<REPO>\backend\test\config.test.js"/>
+	<testcase name="conversación única entre participantes distintos" time="0.767002" classname="test" file="<REPO>\backend\test\conversations.test.js"/>
+	<testcase name="mensaje del comprador llega al vendedor y persiste" time="0.033594" classname="test" file="<REPO>\backend\test\conversations.test.js"/>
+	<testcase name="bloquea lectura escritura y suplantación por terceros" time="0.034507" classname="test" file="<REPO>\backend\test\conversations.test.js"/>
+	<testcase name="migraciones PostgreSQL idempotentes y catálogo inicial" time="0.100655" classname="test" file="<REPO>\backend\test\database.test.js"/>
+	<testcase name="health confirma la conexión real y no expone secretos" time="0.019658" classname="test" file="<REPO>\backend\test\database.test.js"/>
+	<testcase name="rollback conserva la integridad cuando falla una escritura" time="0.010492" classname="test" file="<REPO>\backend\test\database.test.js"/>
+	<testcase name="INIT-01 crea un administrador que puede iniciar sesión y consultar Gestión" time="0.525972" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-02 reiniciar conserva la contraseña y no duplica cuenta ni auditoría" time="0.343614" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-03 no promueve ni cambia la contraseña de una cuenta estudiante existente" time="0.456162" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-04 una base con otras cuentas no recibe un administrador inicial nuevo" time="0.395502" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-05 no reactiva un administrador suspendido" time="0.292545" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-06 rechaza datos inválidos y dominios ajenos sin crear cuentas" time="0.226142" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="INIT-07 dos arranques concurrentes crean una sola cuenta y un evento" time="0.349517" classname="test" file="<REPO>\backend\test\initial-admin.test.js"/>
+	<testcase name="publicar exige sesión sin confirmar correo y no acepta suplantar propietario" time="0.764616" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="contenido inválido se rechaza y las consultas están parametrizadas" time="0.054354" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="solo el propietario edita y retira; persiste con una nueva instancia de API" time="0.051382" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="favoritos idempotentes se conservan en PostgreSQL" time="0.076635" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="la carga verifica MIME contenido extensión y tamaño antes de publicar" time="0.184939" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="retirar conserva historial y excluye el artículo del catálogo" time="0.019931" classname="test" file="<REPO>\backend\test\listings.test.js"/>
+	<testcase name="reporte persistente evita duplicados y limita acceso administrativo" time="0.878994" classname="test" file="<REPO>\backend\test\moderation.test.js"/>
+	<testcase name="administrador revisa resuelve y registra una decisión real" time="0.085265" classname="test" file="<REPO>\backend\test\moderation.test.js"/>
+	<testcase name="moderación retira contenido sin borrar su historial" time="0.031902" classname="test" file="<REPO>\backend\test\moderation.test.js"/>
+	<testcase name="suspensión revoca sesiones y oculta publicaciones; no modifica administradores" time="0.093495" classname="test" file="<REPO>\backend\test\moderation.test.js"/>
+	<testcase name="categorías y carreras se administran sin modificar referencias históricas" time="0.052599" classname="test" file="<REPO>\backend\test\moderation.test.js"/>
+	<testcase name="dos aceptaciones simultáneas solo reservan el artículo una vez" time="0.744508" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="estados terminales bloquean solicitudes y las calificaciones exigen finalización" time="0.091547" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="cancelar una reserva libera disponibilidad y rechaza terceros" time="0.088045" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="renta valida fechas e importe y permite registrar devolución" time="0.125083" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="intercambio reserva ambos artículos y no permite reutilizar el ofrecido" time="0.105793" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="retirar una oferta de intercambio cancela las solicitudes pendientes relacionadas" time="0.084937" classname="test" file="<REPO>\backend\test\operations.test.js"/>
+	<testcase name="publicación y sesión sobreviven al reinicio real del proceso Node" time="2.846765" classname="test" file="<REPO>\backend\test\persistence.test.js"/>
+	<testcase name="SEC-01 registro no revela si el correo o la matrícula ya existen" time="0.754358" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-02 subidas concurrentes respetan el cupo de veinte imágenes pendientes" time="0.420976" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-03 una devolución anterior no libera una renta posterior" time="0.340092" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-04 aceptar un intercambio revalida la modalidad de la oferta" time="0.256366" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-05 login limita fallos de una cuenta aunque cambie la IP" time="0.746070" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-06 CORS exacto y CSRF rechazan orígenes y tokens manipulados" time="0.065879" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-07 SQLi y mass assignment no alteran datos ni elevan privilegios" time="0.131779" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-08 respuestas públicas no exponen correo hashes ni tokens" time="0.084868" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-09 subida normaliza contenido y elimina metadatos sin usar rutas del cliente" time="0.232116" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-10 rutas archivos secretos y enlaces externos no se resuelven como recursos" time="0.023189" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-11 errores JSON y fallos internos devuelven mensajes seguros" time="0.014992" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-12 cookie de producción expira y sesiones nuevas no reutilizan tokens" time="0.171125" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-13 token de recuperación concurrente se consume una sola vez" time="0.177312" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-14 cabeceras CSP HSTS nosniff y bloqueo de marcos están presentes" time="0.004457" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-15 login correcto no consume el cupo de fallos por cuenta" time="0.772950" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SEC-16 dominio itesa.edu.mx se compara completo sin verificar cuentas automáticamente" time="0.089224" classname="test" file="<REPO>\backend\test\security.test.js"/>
+	<testcase name="SQL-URL-01 búsquedas con SQL se tratan como valores y conservan datos" time="0.782239" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<testcase name="SQL-URL-02 IDs filtros y credenciales manipulados no ejecutan SQL" time="0.104762" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<testcase name="SQL-URL-03 acceso directo y cookie inventada no sustituyen la sesión" time="0.043254" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<testcase name="SQL-URL-04 URLs cabeceras y métodos alternos no elevan al estudiante a admin" time="0.051675" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<testcase name="SQL-URL-05 conocer IDs ajenos no permite leer mensajes ni modificar recursos" time="0.064304" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<testcase name="SQL-URL-06 parámetros de identidad no cambian el alcance de listas privadas" time="0.034491" classname="test" file="<REPO>\backend\test\sql-url-security.test.js"/>
+	<!-- tests 67 -->
+	<!-- suites 0 -->
+	<!-- pass 67 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 29637.5587 -->
+</testsuites>

@@ -1,0 +1,248 @@
+{
+  "runId": "qa-mwu0dedm",
+  "origin": "http://127.0.0.1:3000/",
+  "dateMexico": "2026-11-23",
+  "actor": "Codex con dos cuentas sintéticas",
+  "accounts": {
+    "seller": {
+      "name": "QA Vendedor 23NOV",
+      "email": "qa-mwu0dedm-v@itesa.edu.mx"
+    },
+    "buyer": {
+      "name": "QA Comprador 23NOV",
+      "email": "qa-mwu0dedm-c@itesa.edu.mx"
+    }
+  },
+  "listingTitle": "PRUEBA QA Calculadora qa-mwu0dedm",
+  "amountMxn": 120,
+  "scope": "Prueba funcional local con registros persistentes de demostración; sin pagos ni entregas reales.",
+  "cases": [
+    {
+      "id": "UV-01",
+      "module": "Registro y sesión",
+      "action": "Crear vendedor desde el formulario con dominio itesa.edu.mx y entrar con sus credenciales.",
+      "expected": "Cuenta nueva y sesión válida sin confirmación de correo.",
+      "observed": "El formulario volvió a Inicia sesión y el acceso mostró el perfil QV y las acciones de usuario autenticado.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:21:19.455Z"
+    },
+    {
+      "id": "UV-02",
+      "module": "Publicaciones",
+      "action": "El vendedor publica un artículo ficticio de Venta por $120 desde el formulario.",
+      "expected": "Publicación guardada, asociada al vendedor y disponible en el catálogo.",
+      "observed": "Apareció Publicación guardada y una tarjeta con el título de prueba, precio $120, modalidad Venta y estado Disponible.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:22:04.728Z"
+    },
+    {
+      "id": "UV-03",
+      "module": "Registro y sesión",
+      "action": "Crear comprador desde el formulario y acceder después de cerrar la sesión del vendedor.",
+      "expected": "Segunda cuenta independiente con su propio perfil y acceso válido.",
+      "observed": "El acceso mostró QC y el perfil QA Comprador 23NOV, Mecatrónica, cuarto semestre, con correo distinto del vendedor.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:23:03.959Z"
+    },
+    {
+      "id": "UV-04",
+      "module": "Mensajes",
+      "action": "El comprador abre el artículo de otra cuenta y envía un mensaje al vendedor.",
+      "expected": "Conversación asociada al artículo y mensaje visible en su historial.",
+      "observed": "El mensaje de prueba quedó en el historial y en la vista previa de la conversación con QA Vendedor 23NOV, con fecha y hora.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:23:56.971Z"
+    },
+    {
+      "id": "UV-05",
+      "module": "Mensajes",
+      "action": "Cerrar sesión del comprador, entrar como vendedor, leer el mensaje y responder.",
+      "expected": "El vendedor ve el mensaje de la otra cuenta y puede contestar en la misma conversación.",
+      "observed": "El historial del vendedor contiene el mensaje del comprador y su respuesta, con las marcas de fecha y hora de ambos mensajes.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:25:35.821Z"
+    },
+    {
+      "id": "UV-06",
+      "module": "Mensajes y persistencia",
+      "action": "Volver a entrar como comprador y abrir la conversación.",
+      "expected": "La respuesta del vendedor y el mensaje original siguen disponibles.",
+      "observed": "El comprador recuperó ambos mensajes completos en la misma conversación tras cambiar de sesión.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:25:58.672Z"
+    },
+    {
+      "id": "UV-07",
+      "module": "Operaciones de venta",
+      "action": "El comprador envía la solicitud del artículo de $120.",
+      "expected": "Solicitud nueva en Pendiente con propietario e importe correctos.",
+      "observed": "Operaciones mostró Pendiente, Propietario QA Vendedor 23NOV e Importe acordado $120.00 MXN. La cuenta compradora solo tiene Cancelar solicitud.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:26:23.701Z"
+    },
+    {
+      "id": "UV-08",
+      "module": "Operaciones de venta",
+      "action": "El vendedor acepta y confirma la solicitud del comprador.",
+      "expected": "La solicitud pasa de Pendiente a Aceptada y aparece la opción de finalizar.",
+      "observed": "La cuenta vendedora mostró Aceptada y Finalizar operación para la solicitud de QA Comprador 23NOV.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:26:46.469Z"
+    },
+    {
+      "id": "UV-09",
+      "module": "Operaciones de venta",
+      "action": "El vendedor confirma Finalizar operación en la solicitud aceptada.",
+      "expected": "Estado Finalizada y cierre de las acciones de aceptar o finalizar nuevamente.",
+      "observed": "La tarjeta del vendedor mostró Finalizada, importe $120.00 MXN y la opción Calificar.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:27:28.250Z"
+    },
+    {
+      "id": "UV-10",
+      "module": "Operaciones y persistencia",
+      "action": "Cerrar sesión del vendedor y consultar Operaciones con el comprador.",
+      "expected": "El comprador ve la misma venta finalizada, propietario e importe.",
+      "observed": "La nueva sesión del comprador mostró Finalizada para el artículo de QA Vendedor 23NOV por $120.00 MXN.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:27:40.758Z"
+    },
+    {
+      "id": "UV-11",
+      "module": "Calificaciones",
+      "action": "El comprador califica la operación finalizada con cinco estrellas y un comentario identificado como prueba de Codex.",
+      "expected": "Calificación guardada y formulario de calificación retirado de esa operación.",
+      "observed": "La tarjeta mostró Calificación registrada y el aviso Calificación guardada.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:28:11.893Z"
+    },
+    {
+      "id": "UV-12",
+      "module": "Persistencia y perfil",
+      "action": "Volver a entrar como vendedor, abrir Mi perfil y recargar la página.",
+      "expected": "Se conservan artículo Vendido, una operación finalizada, reputación y comentario del comprador.",
+      "observed": "Tras recargar, el perfil mostró Vendido · Venta · $120.00, una operación finalizada, reputación 5.0 y el comentario de QA Comprador 23NOV.",
+      "status": "APROBADA",
+      "observedUtc": "2026-11-24T01:28:37.446Z"
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "capturas/01-vendedor-creado.jpg",
+      "description": "Perfil de la cuenta vendedora creada desde el formulario.",
+      "caseIds": [
+        "UV-01"
+      ],
+      "capturedUtc": "2026-11-24T01:21:39.924Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=perfil"
+    },
+    {
+      "file": "capturas/02-articulo-publicado.jpg",
+      "description": "Artículo ficticio de venta disponible en el catálogo.",
+      "caseIds": [
+        "UV-02"
+      ],
+      "capturedUtc": "2026-11-24T01:22:27.224Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=explorar"
+    },
+    {
+      "file": "capturas/03-comprador-creado.jpg",
+      "description": "Perfil de la segunda cuenta registrada desde la interfaz.",
+      "caseIds": [
+        "UV-03"
+      ],
+      "capturedUtc": "2026-11-24T01:23:03.999Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=perfil"
+    },
+    {
+      "file": "capturas/04-mensaje-comprador.jpg",
+      "description": "Primer mensaje enviado por el comprador desde su sesión.",
+      "caseIds": [
+        "UV-04"
+      ],
+      "capturedUtc": "2026-11-24T01:24:42.799Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=mensajes"
+    },
+    {
+      "file": "capturas/05-respuesta-vendedor.jpg",
+      "description": "Historial visto por el vendedor con el mensaje recibido y su respuesta.",
+      "caseIds": [
+        "UV-05"
+      ],
+      "capturedUtc": "2026-11-24T01:25:35.877Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=mensajes"
+    },
+    {
+      "file": "capturas/06-respuesta-recibida-comprador.jpg",
+      "description": "La cuenta compradora recibe y conserva la respuesta de la cuenta vendedora.",
+      "caseIds": [
+        "UV-06"
+      ],
+      "capturedUtc": "2026-11-24T01:25:58.731Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=mensajes"
+    },
+    {
+      "file": "capturas/07-solicitud-pendiente.jpg",
+      "description": "Solicitud de compra creada por el comprador.",
+      "caseIds": [
+        "UV-07"
+      ],
+      "capturedUtc": "2026-11-24T01:26:23.764Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=operaciones"
+    },
+    {
+      "file": "capturas/08-solicitud-aceptada.jpg",
+      "description": "Solicitud aceptada por el vendedor.",
+      "caseIds": [
+        "UV-08"
+      ],
+      "capturedUtc": "2026-11-24T01:27:08.393Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=operaciones"
+    },
+    {
+      "file": "capturas/09-venta-finalizada-vendedor.jpg",
+      "description": "Venta ficticia finalizada desde la cuenta vendedora.",
+      "caseIds": [
+        "UV-09"
+      ],
+      "capturedUtc": "2026-11-24T01:27:28.297Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=operaciones"
+    },
+    {
+      "file": "capturas/10-venta-finalizada-comprador.jpg",
+      "description": "La cuenta compradora confirma la venta finalizada tras volver a entrar.",
+      "caseIds": [
+        "UV-10"
+      ],
+      "capturedUtc": "2026-11-24T01:27:40.810Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=operaciones"
+    },
+    {
+      "file": "capturas/11-calificacion-registrada.jpg",
+      "description": "El comprador registra la calificación de la operación de prueba.",
+      "caseIds": [
+        "UV-11"
+      ],
+      "capturedUtc": "2026-11-24T01:28:11.933Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=operaciones"
+    },
+    {
+      "file": "capturas/12-perfil-persistente.jpg",
+      "description": "Perfil vendedor después de una nueva sesión y recarga; actividad y reputación conservadas.",
+      "caseIds": [
+        "UV-12"
+      ],
+      "capturedUtc": "2026-11-24T01:28:37.521Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=perfil"
+    },
+    {
+      "file": "capturas/13-vendido-y-comentario.jpg",
+      "description": "Artículo Vendido y calificación del comprador conservados después de recargar.",
+      "caseIds": [
+        "UV-12"
+      ],
+      "capturedUtc": "2026-11-24T01:28:48.687Z",
+      "sourceUrl": "http://127.0.0.1:3000/?vista=perfil"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "builtUtc": "2026-11-24T01:37:52Z",
+  "baseCommit": "045f412c23079b6855b9230dfd33b4e5ac2602cc",
+  "reference": "entregables/entregable_testing_2026-11-12/CampusTrade_Testing_Unificado_Con_Fotos_2026-11-13.docx",
+  "referenceSha256": "1dbddaff1b06ff344fd9f0943e69b7f92878c7cd8d2dc75e8dc4bab03c191099",
+  "output": "CampusTrade_Pruebas_Usuarios_Mensajes_Venta_2026-11-23.docx",
+  "sha256": "44eed09edefa3f60fcc99ec031eb9240a5bf6a15ad3d8358f9843abdd18aedb2",
+  "uiCases": 12,
+  "databaseChecks": 8,
+  "inlineImages": 13,
+  "changedReferenceParts": [
+    "docProps/core.xml",
+    "word/document.xml",
+    "word/_rels/document.xml.rels",
+    "word/footer1.xml"
+  ],
+  "unusedOldFigurePartsRemoved": 69,
+  "images": [
+    {
+      "file": "capturas/01-vendedor-creado.jpg",
+      "sha256": "fcaff8542499c787e6b1dc8ae67c1967174ad89ac99127d8211bcce88378ffec",
+      "drawingId": 1,
+      "relationship": "rIdUserTradeEvidence1",
+      "target": "word/media/usertrade_01-vendedor-creado.jpg"
+    },
+    {
+      "file": "capturas/02-articulo-publicado.jpg",
+      "sha256": "76eecd91a6c61248489639d957bb73d6f93de1aef8cef5cb1b8d409446b2ee91",
+      "drawingId": 2,
+      "relationship": "rIdUserTradeEvidence2",
+      "target": "word/media/usertrade_02-articulo-publicado.jpg"
+    },
+    {
+      "file": "capturas/03-comprador-creado.jpg",
+      "sha256": "955d6faf72cad4b1cf7768551dd670d3b82c6b1dfddab8a1990ff9385d85cab0",
+      "drawingId": 3,
+      "relationship": "rIdUserTradeEvidence3",
+      "target": "word/media/usertrade_03-comprador-creado.jpg"
+    },
+    {
+      "file": "capturas/04-mensaje-comprador.jpg",
+      "sha256": "825b389560896e77d76758d38fff8423c23450de6699bb5a96b0125afffd2fa7",
+      "drawingId": 4,
+      "relationship": "rIdUserTradeEvidence4",
+      "target": "word/media/usertrade_04-mensaje-comprador.jpg"
+    },
+    {
+      "file": "capturas/05-respuesta-vendedor.jpg",
+      "sha256": "084ef9ba0d09b136abfe404467376d2cff960307530afe344796fd2b8ba3eb3e",
+      "drawingId": 5,
+      "relationship": "rIdUserTradeEvidence5",
+      "target": "word/media/usertrade_05-respuesta-vendedor.jpg"
+    },
+    {
+      "file": "capturas/06-respuesta-recibida-comprador.jpg",
+      "sha256": "960061fa9465b9e89d07987396dd1964aa95ac853790675d9979c82d7ae32dcc",
+      "drawingId": 6,
+      "relationship": "rIdUserTradeEvidence6",
+      "target": "word/media/usertrade_06-respuesta-recibida-comprador.jpg"
+    },
+    {
+      "file": "capturas/07-solicitud-pendiente.jpg",
+      "sha256": "f1d161f69fbf602c82615042ed52cfd5de33d17ca50a75d270c71ef48f4949f2",
+      "drawingId": 7,
+      "relationship": "rIdUserTradeEvidence7",
+      "target": "word/media/usertrade_07-solicitud-pendiente.jpg"
+    },
+    {
+      "file": "capturas/08-solicitud-aceptada.jpg",
+      "sha256": "99c1af75786772da1578a1bdea5cfd6a3fe826210b4e5f3778bc958ad33f6742",
+      "drawingId": 8,
+      "relationship": "rIdUserTradeEvidence8",
+      "target": "word/media/usertrade_08-solicitud-aceptada.jpg"
+    },
+    {
+      "file": "capturas/09-venta-finalizada-vendedor.jpg",
+      "sha256": "53e8c67e93dccd57ed6c82cb005d290eeac65ad82de3e72ddd7aaf8272c4f86e",
+      "drawingId": 9,
+      "relationship": "rIdUserTradeEvidence9",
+      "target": "word/media/usertrade_09-venta-finalizada-vendedor.jpg"
+    },
+    {
+      "file": "capturas/10-venta-finalizada-comprador.jpg",
+      "sha256": "fa805919fe11cc29798ba98dc3a3fac078f743927f8f34b80fa7073c60943696",
+      "drawingId": 10,
+      "relationship": "rIdUserTradeEvidence10",
+      "target": "word/media/usertrade_10-venta-finalizada-comprador.jpg"
+    },
+    {
+      "file": "capturas/11-calificacion-registrada.jpg",
+      "sha256": "5d9ab8f56a7b0d2e81f556fd2182b61d1e08d55713afc91c8849960b06072c99",
+      "drawingId": 11,
+      "relationship": "rIdUserTradeEvidence11",
+      "target": "word/media/usertrade_11-calificacion-registrada.jpg"
+    },
+    {
+      "file": "capturas/13-vendido-y-comentario.jpg",
+      "sha256": "e69e47576febeb16b39310d93fc2d1b5857a78720323ffcdb1786eabe15df274",
+      "drawingId": 12,
+      "relationship": "rIdUserTradeEvidence12",
+      "target": "word/media/usertrade_13-vendido-y-comentario.jpg"
+    },
+    {
+      "file": "capturas/12-perfil-persistente.jpg",
+      "sha256": "b68e921bd79b5f9c35880c860fb72afb0493a4639e640d5bc912a68d7c8c83ea",
+      "drawingId": 13,
+      "relationship": "rIdUserTradeEvidence13",
+      "target": "word/media/usertrade_12-perfil-persistente.jpg"
+    }
+  ],
+  "casePages": [
+    {
+      "id": "UV-01",
+      "expectedPage": 2,
+      "image": "capturas/01-vendedor-creado.jpg",
+      "verifiedPage": 2,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-02",
+      "expectedPage": 3,
+      "image": "capturas/02-articulo-publicado.jpg",
+      "verifiedPage": 3,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-03",
+      "expectedPage": 4,
+      "image": "capturas/03-comprador-creado.jpg",
+      "verifiedPage": 4,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-04",
+      "expectedPage": 5,
+      "image": "capturas/04-mensaje-comprador.jpg",
+      "verifiedPage": 5,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-05",
+      "expectedPage": 6,
+      "image": "capturas/05-respuesta-vendedor.jpg",
+      "verifiedPage": 6,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-06",
+      "expectedPage": 7,
+      "image": "capturas/06-respuesta-recibida-comprador.jpg",
+      "verifiedPage": 7,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-07",
+      "expectedPage": 8,
+      "image": "capturas/07-solicitud-pendiente.jpg",
+      "verifiedPage": 8,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-08",
+      "expectedPage": 9,
+      "image": "capturas/08-solicitud-aceptada.jpg",
+      "verifiedPage": 9,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-09",
+      "expectedPage": 10,
+      "image": "capturas/09-venta-finalizada-vendedor.jpg",
+      "verifiedPage": 10,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-10",
+      "expectedPage": 11,
+      "image": "capturas/10-venta-finalizada-comprador.jpg",
+      "verifiedPage": 11,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-11",
+      "expectedPage": 12,
+      "image": "capturas/11-calificacion-registrada.jpg",
+      "verifiedPage": 12,
+      "samePageImage": true
+    },
+    {
+      "id": "UV-12",
+      "expectedPage": 13,
+      "image": "capturas/13-vendido-y-comentario.jpg",
+      "verifiedPage": 13,
+      "samePageImage": true
+    }
+  ],
+  "renderedPages": 14,
+  "verifiedInlineImages": 13
+}

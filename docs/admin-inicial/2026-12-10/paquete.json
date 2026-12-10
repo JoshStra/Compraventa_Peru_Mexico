@@ -1,0 +1,75 @@
+{
+  "startedUtc": "2026-12-10T20:29:19.711Z",
+  "finishedUtc": "2026-12-10T20:30:17.165Z",
+  "passed": 9,
+  "failed": 0,
+  "image": "sha256:14628d1d1b418b3614c71ac4bf990b814c2695eacc5bd00f932236b32d1f09ff",
+  "checks": [
+    {
+      "id": "PACK-01",
+      "description": "Inicio completo y PostgreSQL conectado",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:29:32.431Z"
+    },
+    {
+      "id": "PACK-02",
+      "description": "Base inicial con esquema, catalogos y un administrador Argon2id",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:29:32.737Z"
+    },
+    {
+      "id": "PACK-03",
+      "description": "Respaldo real restaurado y contrasena del administrador verificada",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:29:34.332Z"
+    },
+    {
+      "id": "PACK-04",
+      "description": "Login con las credenciales entregadas y acceso administrativo",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:29:34.454Z"
+    },
+    {
+      "id": "PACK-05",
+      "description": "La administracion sigue exigiendo sesion",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:29:34.458Z"
+    },
+    {
+      "id": "PACK-06",
+      "description": "Suite API completa aprobada en esquemas locales aislados",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:30:04.426Z"
+    },
+    {
+      "id": "PACK-07",
+      "description": "Recrear app conserva cuenta, permisos y contrasena sin duplicar auditoria",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:30:12.116Z"
+    },
+    {
+      "id": "PACK-08",
+      "description": "Registro desde el origen del servidor conserva rol estudiante y bloqueo 403",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:30:12.260Z"
+    },
+    {
+      "id": "PACK-09",
+      "description": "Navegador real inicia sesion, muestra Gestion y cierra sesion",
+      "state": "passed",
+      "checkedUtc": "2026-12-10T20:30:16.902Z"
+    }
+  ],
+  "databaseSnapshot": {
+    "users": 1,
+    "administrators": 1,
+    "sessions": 0,
+    "careers": 3,
+    "categories": 4,
+    "migrations": 2,
+    "sha256": "6d862b62af4ec7c89b5666720eab1b93ca982604eb755c66f7f47a8927d3ef93",
+    "restorationVerified": true
+  },
+  "credentialsFile": "privado/CREDENCIALES_ADMIN.txt",
+  "privateCredentialsPrinted": false
+}

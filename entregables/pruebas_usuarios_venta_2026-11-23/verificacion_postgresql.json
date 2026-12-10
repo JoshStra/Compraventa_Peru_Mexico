@@ -1,0 +1,196 @@
+{
+  "runId": "qa-mwu0dedm",
+  "readOnlyQuery": true,
+  "scope": "Solo filas de las dos cuentas sintéticas y sus recursos.",
+  "database": {
+    "checkedUtc": "2026-11-24T01:31:31.295445+00:00",
+    "users": [
+      {
+        "id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "email": "qa-mwu0dedm-c@itesa.edu.mx",
+        "name": "QA Comprador 23NOV",
+        "role": "student",
+        "verified_at": null,
+        "suspended": false,
+        "created_at": "2026-11-24T01:22:46.757893+00:00"
+      },
+      {
+        "id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "email": "qa-mwu0dedm-v@itesa.edu.mx",
+        "name": "QA Vendedor 23NOV",
+        "role": "student",
+        "verified_at": null,
+        "suspended": false,
+        "created_at": "2026-11-24T01:20:55.788699+00:00"
+      }
+    ],
+    "listings": [
+      {
+        "id": "4b251c7f-25a2-481f-9264-10385dae9798",
+        "seller_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "title": "PRUEBA QA Calculadora qa-mwu0dedm",
+        "modality": "sale",
+        "status": "sold",
+        "price_cents": 12000,
+        "deleted_at": null,
+        "created_at": "2026-11-24T01:21:56.324583+00:00",
+        "updated_at": "2026-11-24T01:27:15.477318+00:00"
+      }
+    ],
+    "conversations": [
+      {
+        "id": "1ceaada1-4b42-4f1b-91c5-596de752c45d",
+        "listing_id": "4b251c7f-25a2-481f-9264-10385dae9798",
+        "buyer_id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "seller_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "created_at": "2026-11-24T01:23:20.79286+00:00"
+      }
+    ],
+    "messages": [
+      {
+        "id": "f747bcbd-f261-4f8d-bf08-c6456be8baa8",
+        "conversation_id": "1ceaada1-4b42-4f1b-91c5-596de752c45d",
+        "sender_id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "body": "PRUEBA QA: Hola, ¿sigue disponible la calculadora? Propongo entrega de prueba en biblioteca.",
+        "sent_at": "2026-11-24T01:23:30.113665+00:00"
+      },
+      {
+        "id": "54f61807-052d-4f18-b9f1-2ca68d7398d2",
+        "conversation_id": "1ceaada1-4b42-4f1b-91c5-596de752c45d",
+        "sender_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "body": "PRUEBA QA: Sí, disponible por $120. Acepto la solicitud de demostración; sin pago ni entrega reales.",
+        "sent_at": "2026-11-24T01:25:13.673495+00:00"
+      }
+    ],
+    "operations": [
+      {
+        "id": "db0fe518-0129-4a38-b017-3aaa0bc75a33",
+        "listing_id": "4b251c7f-25a2-481f-9264-10385dae9798",
+        "requester_id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "type": "sale",
+        "status": "completed",
+        "amount_cents": 12000,
+        "created_at": "2026-11-24T01:26:13.247779+00:00",
+        "updated_at": "2026-11-24T01:27:15.477318+00:00"
+      }
+    ],
+    "ratings": [
+      {
+        "id": "dd8e703d-b8cd-4179-9020-0e0de7f9110b",
+        "operation_id": "db0fe518-0129-4a38-b017-3aaa0bc75a33",
+        "author_id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "target_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "score": 5,
+        "comment": "PRUEBA QA por Codex: mensajes y cierre de venta funcionaron; sin entrega ni pago reales.",
+        "created_at": "2026-11-24T01:27:50.829502+00:00"
+      }
+    ],
+    "auditEvents": [
+      {
+        "id": 2,
+        "actor_id": "3042aeba-c1a3-4b83-a843-2e19a92f426c",
+        "action": "operation_requested",
+        "resource_id": "db0fe518-0129-4a38-b017-3aaa0bc75a33",
+        "created_at": "2026-11-24T01:26:13.247779+00:00"
+      },
+      {
+        "id": 3,
+        "actor_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "action": "operation_accepted",
+        "resource_id": "db0fe518-0129-4a38-b017-3aaa0bc75a33",
+        "created_at": "2026-11-24T01:26:46.333172+00:00"
+      },
+      {
+        "id": 4,
+        "actor_id": "6af5731a-2a3b-44fa-99a4-efa02ad0e6bc",
+        "action": "operation_completed",
+        "resource_id": "db0fe518-0129-4a38-b017-3aaa0bc75a33",
+        "created_at": "2026-11-24T01:27:15.477318+00:00"
+      }
+    ],
+    "activeSessions": 0
+  },
+  "checks": [
+    {
+      "id": "DB-01",
+      "description": "Dos cuentas distintas con rol student, sin suspensión ni verificación inventada",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.311Z"
+    },
+    {
+      "id": "DB-02",
+      "description": "Publicación del vendedor, modalidad sale, importe 12000 centavos y estado sold",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-03",
+      "description": "Una conversación enlaza comprador, vendedor y artículo correctos",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-04",
+      "description": "Dos mensajes persistentes con remitentes distintos y marcas temporales",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-05",
+      "description": "Venta completed enlazada al comprador y al artículo por 12000 centavos",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-06",
+      "description": "Calificación de cinco estrellas del comprador hacia el vendedor con comentario de prueba",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-07",
+      "description": "Auditoría registra solicitud, aceptación y finalización con actores correctos",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    },
+    {
+      "id": "DB-08",
+      "description": "Las sesiones de las dos cuentas quedaron cerradas al concluir la prueba",
+      "status": "APROBADA",
+      "checkedUtc": "2026-11-24T01:31:31.312Z"
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "database": "connected",
+    "version": "0.3.0"
+  },
+  "catalog": {
+    "items": [],
+    "page": 1,
+    "limit": 12,
+    "total": 0
+  },
+  "sourceChecks": [
+    {
+      "file": "backend/src/services/auth.js",
+      "sha256": "5211a5a32d992fe4b726400a2019233870641532146a6750acba27d10137997d",
+      "matchesContainer": true
+    },
+    {
+      "file": "backend/src/services/conversations.js",
+      "sha256": "5f1c299f6c2f054b93fb9c330c8891a73a90a25f19b0b90b43c9bedf5a31a27a",
+      "matchesContainer": true
+    },
+    {
+      "file": "backend/src/services/operations.js",
+      "sha256": "346f82be4d8ec82a6de49a06220c2f27e81caf33319dcf71776183c8f74d9ae4",
+      "matchesContainer": true
+    },
+    {
+      "file": "backend/src/validators/index.js",
+      "sha256": "acbbf1925e57aa1018666f41c0785c2241dabd200b16a8b611391f4cc0e579ae",
+      "matchesContainer": true
+    }
+  ]
+}

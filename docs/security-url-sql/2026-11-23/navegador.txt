@@ -1,0 +1,30 @@
+[WebServer] (node:72724) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+[WebServer] (node:69416) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+[WebServer] (Use `node --trace-warnings ...` to show where the warning was created)
+
+Running 8 tests using 2 workers
+
+(node:65460) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:74136) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 2 [desktop] › frontend\e2e\security.spec.js:68:1 › SEC-UI-02 historial de rentas ofrece devolución solo para la renta vigente (1.8s)
+  ok 1 [desktop] › frontend\e2e\security.spec.js:15:1 › SEC-UI-01 contenido XSS almacenado se representa como texto en catálogo y mensajes (2.1s)
+  ok 3 [desktop] › frontend\e2e\security.spec.js:126:1 › SEC-UI-03 URL privada exige sesión y la API administrativa devuelve 401 (397ms)
+(node:46764) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 4 [desktop] › frontend\e2e\security.spec.js:148:1 › SEC-UI-04 URL de gestión no eleva al estudiante y la API devuelve 403 (845ms)
+(node:32272) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 5 [mobile] › frontend\e2e\security.spec.js:15:1 › SEC-UI-01 contenido XSS almacenado se representa como texto en catálogo y mensajes (1.7s)
+  ok 6 [mobile] › frontend\e2e\security.spec.js:68:1 › SEC-UI-02 historial de rentas ofrece devolución solo para la renta vigente (1.5s)
+  ok 7 [mobile] › frontend\e2e\security.spec.js:126:1 › SEC-UI-03 URL privada exige sesión y la API administrativa devuelve 401 (512ms)
+  ok 8 [mobile] › frontend\e2e\security.spec.js:148:1 › SEC-UI-04 URL de gestión no eleva al estudiante y la API devuelve 403 (972ms)
+[WebServer] npm notice
+[WebServer] npm notice New minor version of npm available! 11.6.2 -> 11.21.3
+[WebServer] npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3
+[WebServer] npm notice To update run: npm install -g npm@11.21.3
+[WebServer] npm notice
+
+  8 passed (10.5s)
